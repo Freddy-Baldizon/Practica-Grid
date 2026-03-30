@@ -1,8 +1,47 @@
-.container{
+/*.container{
+     grid-template-columns: repeat(auto-fit,minmax(200px, 3fr)) ;
+    grid-template-rows: repeat(auto-fill, minmax(200px, 1fr)) 1fr 1fr ; 
+    grid-auto-flow: row;
+    gap: 10px;
+    
+    
+   
+} */
+
+/* .container{
     display: grid;
+    grid-template-columns: 50px 50px 50px 50px;
+    grid-template-rows: auto;
+    grid-template-areas: 
+    "header header header header"
+    "main main . sidebar"
+    "footer footer footer footer"
+    ;
+    gap: 10px;
+    grid-auto-flow: row;
 }
 
-.item1{
+.header{
+    grid-area: header;
+    background:aqua ;
+}
+
+.sidebar{
+    grid-area: sidebar;
+    background: blue;
+}
+
+.main{
+     grid-area: main;
+     background: rebeccapurple;
+}
+
+.footer{
+     grid-area: footer;
+     background: red;
+} */
+
+/* .item1{
     background-color: beige;
 }
 
@@ -19,5 +58,28 @@
 }
 
 .item5{
-    background-color: cyan;
+    background-color: chartreuse;
+}
+
+.item{
+    align-content: center;
+    text-align: center;
+    font-style: italic;
+    
+} */
+   
+/* caso 1 */
+
+/* .container{
+    display: gird;
+    grid-template-columns: auto auto;
+    gap: 10px;
+} */
+
+/* caso 2 */
+
+.container{
+     display: gird;
+    grid-template-columns: 1fr 1fr;
+    gap: 10px;
 }
